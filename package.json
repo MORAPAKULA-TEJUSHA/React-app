@@ -1,0 +1,33 @@
+{
+  "name": "namste-react",
+  "version": "1.0.0",
+  "description": "This is react app by Tejusha",
+  "keywords": [
+    "React",
+    "teju",
+    "ram"
+  ],
+  "homepage": "https://github.com/MORAPAKULA-TEJUSHA/React-app#readme",
+  "bugs": {
+    "url": "https://github.com/MORAPAKULA-TEJUSHA/React-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MORAPAKULA-TEJUSHA/React-app.git"
+  },
+  "license": "ISC",
+  "author": "Tejusha morapakula",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  }
+}
